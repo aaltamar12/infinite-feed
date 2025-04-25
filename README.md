@@ -1,15 +1,17 @@
-# Infinite Scroll Feed — Next.js
+# Infinite Feed
 
-Virtual infinite scroll with Intersection Observer, cursor pagination, and skeleton loading.
+Next.js infinite scroll with TanStack Query, Intersection Observer, and cursor pagination.
 
-## Features
-- Cursor-based pagination (no page drift on inserts)
-- Intersection Observer (no scroll listeners)
-- Virtual rendering for large lists
-- Skeleton placeholders during load
-- Pull-to-refresh on mobile
+## Getting started
 
-## Setup
 ```bash
-npm install && npm run dev
+npm install
+npm run dev
+```
+
+## Environment variables
+
+```
+DATABASE_URL=
+NEXT_PUBLIC_PAGE_SIZE=20
 ```
